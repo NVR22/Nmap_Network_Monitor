@@ -1,0 +1,18 @@
+{
+    "target": "192.168.56.10",
+    "scan_date": "2026-12-30T17:31:21",
+    "open_ports": [
+        {
+            "port": 22,
+            "protocol": "tcp",
+            "service": "ssh",
+            "version": "OpenSSH 10.2p1 Ubuntu 2ubuntu3.8"
+        },
+        {
+            "port": 443,
+            "protocol": "tcp",
+            "service": "https",
+            "version": " "
+        }
+    ]
+}
